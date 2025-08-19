@@ -1,0 +1,45 @@
+body{
+    all: unset;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 20px;
+    background-image: url("imagem/calc.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 120vh;
+    width: 190vw;
+}
+.conteudo{
+    background-color: azure;
+    margin: 50px auto;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 20px;
+    width: 50vw;
+    height: 30vh;
+}
+button{
+    background-color: #3d099e;
+    justify-items: center;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input::placeholder {
+    text-align: left;
+    padding-left: 10px;
+    font-size: 15px;
+    color: rgb(14, 14, 14);
+}
+input[type="number"] {
+  background-color: #f0f8ff; 
+  color: #000;               
+  padding: 10px;
+  border: 2px solid #666; 
+  border-radius: 8px;         
+}
